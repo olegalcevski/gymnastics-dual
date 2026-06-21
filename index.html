@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ФГСМ — Федерација за гимнастички спортови</title>
+  <meta name="description" content="Официјална веб платформа за гимнастички спортови, вести, резултати, документи и настани." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="app-config.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="ФГСМ почетна">
+        <span class="brand-mark">Ф</span>
+        <span><strong data-setting="short_name">ФГСМ</strong><small data-setting="tagline">Гимнастика. Дисциплина. Иднина.</small></span>
+      </a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Отвори мени">☰</button>
+      <nav class="site-nav" data-nav>
+        <a href="#news">Вести</a>
+        <a href="#events">Настани</a>
+        <a href="#results">Резултати</a>
+        <a href="#documents">Документи</a>
+        <a href="#gallery">Галерија</a>
+        <a href="#contact">Контакт</a>
+        <a class="admin-link" href="admin/">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-pad">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow" data-setting="accent_text">Официјална федерација</span>
+            <h1 data-setting="hero_title">Официјална платформа за македонската гимнастика</h1>
+            <p data-setting="hero_subtitle">Вести, натпревари, резултати, документи, клубови и галерија — сè управувано преку модерен admin систем.</p>
+            <div class="hero-actions">
+              <a class="btn primary" data-cta="primary" href="#news">Погледни вести</a>
+              <a class="btn ghost" data-cta="secondary" href="#events">Следни настани</a>
+            </div>
+          </div>
+          <div class="hero-card reveal delay-1">
+            <div class="orb orb-a"></div>
+            <div class="orb orb-b"></div>
+            <div class="gym-card">
+              <span class="card-kicker">Live CMS</span>
+              <h2>Admin систем за целата содржина</h2>
+              <p>Вести, настани, резултати, документи, луѓе, галерија и партнери — контролирани од /admin.</p>
+              <div class="mini-metrics">
+                <span><strong data-setting="stats_athletes">500+</strong>Спортисти</span>
+                <span><strong data-setting="stats_clubs">20+</strong>Клубови</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats reveal" aria-label="Бројки">
+        <div><strong data-setting="stats_athletes">500+</strong><span>Спортисти</span></div>
+        <div><strong data-setting="stats_clubs">20+</strong><span>Клубови</span></div>
+        <div><strong data-setting="stats_events">30+</strong><span>Настани годишно</span></div>
+        <div><strong data-setting="stats_years">15+</strong><span>Години развој</span></div>
+      </section>
+
+      <section class="section-pad split-section" id="news">
+        <div class="section-head reveal">
+          <span class="eyebrow">Вести</span>
+          <h2>Последни информации</h2>
+          <p>Динамична секција — секоја нова објава од admin се прикажува автоматски.</p>
+        </div>
+        <div class="cards-grid" data-render="news"></div>
+      </section>
+
+      <section class="section-pad alt" id="events">
+        <div class="section-head reveal">
+          <span class="eyebrow">Календар</span>
+          <h2>Настани и активности</h2>
+        </div>
+        <div class="timeline" data-render="events"></div>
+      </section>
+
+      <section class="section-pad" id="results">
+        <div class="section-head reveal">
+          <span class="eyebrow">Резултати</span>
+          <h2>Официјални резултати</h2>
+        </div>
+        <div class="results-table-wrap reveal">
+          <table class="results-table">
+            <thead><tr><th>Датум</th><th>Натпревар</th><th>Категорија/спортист</th><th>Пласман</th><th>Поени</th></tr></thead>
+            <tbody data-render="results"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section-pad alt" id="people">
+        <div class="section-head reveal">
+          <span class="eyebrow">Тим</span>
+          <h2>Луѓе и организација</h2>
+        </div>
+        <div class="people-grid" data-render="people"></div>
+      </section>
+
+      <section class="section-pad" id="gallery">
+        <div class="section-head reveal">
+          <span class="eyebrow">Галерија</span>
+          <h2>Моменти од гимнастиката</h2>
+        </div>
+        <div class="gallery-grid" data-render="gallery"></div>
+      </section>
+
+      <section class="section-pad alt" id="documents">
+        <div class="section-head reveal">
+          <span class="eyebrow">Документи</span>
+          <h2>Календар, правилници и материјали</h2>
+        </div>
+        <div class="documents-list" data-render="documents"></div>
+      </section>
+
+      <section class="section-pad" id="partners">
+        <div class="section-head reveal">
+          <span class="eyebrow">Поддршка</span>
+          <h2>Партнери</h2>
+        </div>
+        <div class="partners-grid" data-render="partners"></div>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="contact-card reveal">
+          <div>
+            <span class="eyebrow">Контакт</span>
+            <h2>Контактирајте ја федерацијата</h2>
+            <p>За информации, соработка, натпревари или документи.</p>
+          </div>
+          <div class="contact-lines">
+            <a data-contact="email" href="mailto:info@fgsm.mk">info@fgsm.mk</a>
+            <a data-contact="phone" href="tel:+3892000000">+389 2 000 000</a>
+            <span data-setting="address">Скопје, Македонија</span>
+          </div>
+          <div class="socials" data-render="social"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span data-year></span> <span data-setting="short_name">ФГСМ</span>. Сите права се задржани.</span>
+      <a href="admin/">Admin панел</a>
+    </footer>
+  </div>
+
+  <div class="toast" data-toast></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

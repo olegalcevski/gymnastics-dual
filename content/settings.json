@@ -1,0 +1,23 @@
+{
+  "name": "Федерација за гимнастички спортови на Македонија",
+  "short_name": "ФГСМ",
+  "tagline": "Гимнастика. Дисциплина. Иднина.",
+  "hero_title": "Официјална платформа за македонската гимнастика",
+  "hero_subtitle": "Вести, натпревари, резултати, документи, клубови и галерија — сè управувано преку модерен admin систем.",
+  "primary_cta_text": "Погледни вести",
+  "primary_cta_url": "#news",
+  "secondary_cta_text": "Следни настани",
+  "secondary_cta_url": "#events",
+  "phone": "+389 2 000 000",
+  "email": "info@fgsm.mk",
+  "address": "Скопје, Македонија",
+  "facebook": "https://facebook.com/",
+  "instagram": "https://instagram.com/",
+  "youtube": "https://youtube.com/",
+  "hero_image": "",
+  "accent_text": "Официјална федерација",
+  "stats_athletes": "500+",
+  "stats_clubs": "20+",
+  "stats_events": "30+",
+  "stats_years": "15+"
+}

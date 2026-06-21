@@ -1,0 +1,20 @@
+[
+  {
+    "id": "social-001",
+    "platform": "Facebook",
+    "title": "Следете нè на Facebook",
+    "url": "https://facebook.com/",
+    "handle": "@fgsm",
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "social-002",
+    "platform": "Instagram",
+    "title": "Галерии и моменти на Instagram",
+    "url": "https://instagram.com/",
+    "handle": "@fgsm",
+    "status": "published",
+    "featured": true
+  }
+]

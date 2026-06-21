@@ -1,0 +1,9 @@
+.env
+.DS_Store
+node_modules/
+config/config.php
+uploads/*
+!uploads/.gitkeep
+assets/uploads/*
+!assets/uploads/.gitkeep
+.netlify/

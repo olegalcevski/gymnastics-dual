@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — ФГСМ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/admin/admin.css" />
+  <script src="../app-config.js"></script>
+</head>
+<body>
+  <main class="admin-app">
+    <section class="login-screen" data-login-screen>
+      <div class="login-card">
+        <div class="brand-mark">Ф</div>
+        <h1>Admin панел</h1>
+        <p>Контролирај вести, настани, резултати, документи, галерија, партнери и целата динамична содржина.</p>
+        <form data-login-form>
+          <label>Admin password</label>
+          <input type="password" name="password" placeholder="Внеси лозинка" autocomplete="current-password" required />
+          <button type="submit">Најави се</button>
+        </form>
+        <small data-mode-label></small>
+      </div>
+    </section>
+
+    <section class="dashboard hidden" data-dashboard>
+      <aside class="sidebar">
+        <a class="brand" href="../"><span class="brand-mark">Ф</span><span><strong>ФГСМ Admin</strong><small data-admin-mode>Dual hosting</small></span></a>
+        <nav data-type-nav></nav>
+        <button class="logout" data-logout>Одјави се</button>
+      </aside>
+      <section class="workspace">
+        <header class="workspace-head">
+          <div>
+            <span class="eyebrow" data-current-type-label>Content</span>
+            <h1 data-current-title>Admin</h1>
+            <p data-current-help>Додај, измени, објави, истакни или избриши содржина.</p>
+          </div>
+          <div class="actions">
+            <a class="preview" href="../" target="_blank">Отвори вебсајт</a>
+            <button data-new-item>+ Ново</button>
+          </div>
+        </header>
+        <div class="notice" data-notice></div>
+        <div class="admin-grid">
+          <section class="list-panel">
+            <div class="panel-head"><strong>Записи</strong><input data-search placeholder="Пребарај..." /></div>
+            <div class="items-list" data-items-list></div>
+          </section>
+          <section class="editor-panel">
+            <form data-editor-form>
+              <div class="form-empty">Избери запис или кликни „Ново“.</div>
+            </form>
+          </section>
+        </div>
+      </section>
+    </section>
+  </main>
+  <div class="toast" data-toast></div>
+  <script src="../assets/admin/admin.js"></script>
+</body>
+</html>

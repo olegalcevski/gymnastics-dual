@@ -1,0 +1,22 @@
+[
+  {
+    "id": "gallery-001",
+    "title": "Тренинг атмосфера",
+    "image": "",
+    "caption": "Моменти од подготовките на младите гимнастичари.",
+    "category": "Тренинг",
+    "date": "2026-06-10",
+    "status": "published",
+    "featured": true
+  },
+  {
+    "id": "gallery-002",
+    "title": "Натпреварувачки ден",
+    "image": "",
+    "caption": "Концентрација, движење и дисциплина.",
+    "category": "Натпревар",
+    "date": "2026-05-28",
+    "status": "published",
+    "featured": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "gymnastics-dual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dual-hosting gymnastics website: Netlify Functions + GitHub JSON and Zemi PHP + MySQL.",
+  "scripts": {
+    "start": "npx netlify dev",
+    "serve": "python -m http.server 8080"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  }
+}

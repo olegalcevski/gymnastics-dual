@@ -1,0 +1,11 @@
+[
+  {
+    "id": "partner-001",
+    "name": "Партнер организација",
+    "logo": "",
+    "url": "#",
+    "description": "Поддржувач на развојот на гимнастиката.",
+    "status": "published",
+    "featured": true
+  }
+]
